@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Obsidian (if you draft inside your vault)
+.obsidian/
+
+# Jekyll build output (if you ever build locally)
+_site/
+.jekyll-cache/
