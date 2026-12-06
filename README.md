@@ -9,7 +9,8 @@ Each entry covers one machine or challenge end to end: reconnaissance, the attac
 | Machine | Platform | Difficulty | Summary |
 |---|---|---|---|
 | [Basic Pentesting 1](machines/basic-pentesting-1.md) | VulnHub | Beginner | Root via a backdoored ProFTPD service, plus an independent web path through WordPress default credentials. |
+| [DC-1](machines/dc-1.md) | VulnHub | Beginner | Root via unauthenticated Drupalgeddon 2 RCE, then a SUID `find` misconfiguration; the box's alternative routes explained too. |
 
 ---
 
-*More write-ups added as I work through them. Companion tools live in my other repositories.*
+*More write-ups added as I work through them. Companion tooling: [boxkit](https://github.com/Ozone-Volubilis/boxkit), a recon-notes helper I built for this workflow.*
